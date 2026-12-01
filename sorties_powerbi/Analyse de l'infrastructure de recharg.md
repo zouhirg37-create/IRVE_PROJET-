@@ -17,7 +17,7 @@ Ce projet vise à nettoyer, croiser et contrôler les données relatives aux **p
 │   └── evolution_vehicules_temps.csv               # Série temporelle annuelle du parc rechargeable
 ├── script_principal_irve.py                        # Nettoyage IRVE, jointures INSEE/véhicules & exports principaux
 ├── evolution_vehicules.py                          # Préparation et agrégation annuelle AAA OpenData
-├── controle_qualite_irve.py                        # Contrôles qualité, quantiles, puissances et doublons
+├── controle_qualite_irve.py                        # Contrôles qualité, quantites, puissances et doublons
 └── README.md!
 ```
 
