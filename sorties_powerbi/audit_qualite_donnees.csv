@@ -1,0 +1,6 @@
+﻿indicateur,valeur
+Lignes IRVE brutes,181686
+Lignes IRVE sans code INSEE valide,51846
+Points de charge IRVE après déduplication,129838
+Communes présentes dans le référentiel final,34900
+Communes avec véhicules rechargeables mais 0 point de charge,24191

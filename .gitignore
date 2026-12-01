@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+*.csv
+!sorties_powerbi/audit_qualite_donnees.csv
+!sorties_powerbi/evolution_vehicules_temps.csv
+
+.DS_Store
+Thumbs.db
